@@ -1,348 +1,178 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Aigle Consult – Academic Mobility</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-<style>
-:root {
-  --wine-dark: #3a0d0d;
-  --wine-darker: #2a0707;
-  --wine-light: #7c2d12;
-  --gold: #c9a24d;
-  --bg-light: #f8f6f4;
-  --bg-soft: #f3ecec;
-  --text-dark: #1f2937;
-}
-
-* { margin:0; padding:0; box-sizing:border-box; }
-
-body {
-  font-family: 'Inter', sans-serif;
-  background: var(--bg-light);
-  color: var(--text-dark);
-  line-height: 1.7;
-}
-
-.container { width:90%; max-width:1100px; margin:auto; }
-.narrow { max-width:760px; margin:auto; text-align:center; }
-
-/* HEADER */
-header {
-  background: var(--wine-dark);
-  color:white;
-  height:90px;
-  overflow:hidden;
-}
-
-.nav {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  height:100%;
-}
-
-/* LOGO */
-.logo {
-  display:flex;
-  align-items:center;
-  gap:12px;
-  font-weight:700;
-  letter-spacing:1px;
-}
-
-.logo img {
-  height:130px;
-  max-height:100%;
-  width:auto;
-}
-
-/* NAV */
-nav a, .lang {
-  color:#f3e8e8;
-  margin-left:22px;
-  text-decoration:none;
-  font-weight:500;
-  cursor:pointer;
-}
-
-/* HERO */
-.hero {
-  background: linear-gradient(rgba(58,13,13,.9), rgba(58,13,13,.9));
-  color:white;
-  padding:120px 0;
-  text-align:center;
-}
-
-.hero h1 {
-  font-family:'Playfair Display', serif;
-  font-size:44px;
-}
-
-.hero span {
-  display:block;
-  font-size:26px;
-  margin-top:12px;
-}
-
-.hero p {
-  max-width:720px;
-  margin:25px auto 40px;
-  font-size:18px;
-}
-
-/* BUTTONS */
-.buttons a {
-  display:inline-block;
-  padding:14px 32px;
-  margin:0 8px;
-  font-weight:600;
-  text-decoration:none;
-  border-radius:4px;
-}
-
-.btn-gold { background:var(--gold); color:var(--wine-dark); }
-.btn-outline { border:1px solid var(--gold); color:var(--gold); }
-
-/* SECTIONS */
-.about { background:white; padding:90px 0; }
-
-.services {
-  background:var(--bg-soft);
-  padding:110px 0;
-}
-
-.services h2 {
-  text-align:center;
-  font-family:'Playfair Display', serif;
-  font-size:36px;
-  margin-bottom:15px;
-}
-
-.line {
-  width:90px;
-  height:3px;
-  background:var(--wine-dark);
-  margin:0 auto 60px;
-}
-
-.service-grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-  gap:30px;
-}
-
-.service {
-  background:white;
-  padding:40px;
-  border-top:6px solid var(--wine-dark);
-}
-
-.service.gold { border-top:6px solid var(--gold); }
-
-.service h3 {
-  font-family:'Playfair Display', serif;
-  margin-bottom:15px;
-}
-
-/* CONTACT */
-.contact { background:white; padding:100px 0; }
-
-.contact h2 {
-  font-family:'Playfair Display', serif;
-  font-size:34px;
-  margin-bottom:25px;
-}
-
-form input, form textarea {
-  width:100%;
-  padding:14px;
-  margin-bottom:15px;
-  border:1px solid #d6caca;
-}
-
-form button {
-  background:var(--gold);
-  border:none;
-  padding:14px 32px;
-  font-weight:600;
-  cursor:pointer;
-}
-
-/* FOOTER */
-footer {
-  background:var(--wine-darker);
-  color:#e5dcdc;
-  text-align:center;
-  padding:25px;
-  font-size:14px;
-}
-
-/* FLOATING */
-.floating {
-  position:fixed;
-  right:20px;
-  bottom:20px;
-  z-index:999;
-}
-
-.floating a {
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  width:46px;
-  height:46px;
-  margin-top:10px;
-  border-radius:50%;
-  background:var(--wine-dark);
-  color:white;
-  font-size:18px;
-  box-shadow:0 6px 14px rgba(0,0,0,.25);
-}
-
-/* MOBILE */
-@media (max-width: 600px) {
-  header { height:70px; }
-  .logo img { height:80px; }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aigle Consult supports academic mobility and international educational cooperation.">
+  <title>Aigle Consult | Academic Mobility</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/site.js"></script>
 </head>
-
 <body>
-
-<header>
+<header class="site-header">
   <div class="container nav">
-    <div class="logo">
-      <img src="https://raw.githubusercontent.com/Jeankabeya/weblogo/main/logo%20(1).png" alt="Aigle Consult Logo">
+    <a class="logo" href="index.html" aria-label="Aigle Consult home">
+      <img src="https://raw.githubusercontent.com/Jeankabeya/weblogo/main/logo%20(1).png" alt="Aigle Consult logo">
       <span>AIGLE CONSULT</span>
-    </div>
-    <nav>
-      <a href="#about" data-fr="À propos" data-en="About">À propos</a>
-      <a href="#services" data-fr="Services" data-en="Services">Services</a>
-      <a href="#approach" data-fr="Approche" data-en="Approach">Approche</a>
-      <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
-      <span class="lang" onclick="setLang('fr')">FR</span> /
-      <span class="lang" onclick="setLang('en')">EN</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html" aria-current="page"> <span data-fr="Accueil" data-en="Home">Home</span></a>
+      <a href="index.html#about"><span data-fr="À propos" data-en="About">About</span></a>
+      <a href="index.html#services"><span data-fr="Services" data-en="Services">Services</span></a>
+      <a href="students.html" ><span data-fr="Étudiants" data-en="Students">Students</span></a>
+      <a href="schools.html" ><span data-fr="Établissements" data-en="For Schools">For Schools</span></a>
+      <a href="#contact"><span data-fr="Contact" data-en="Contact">Contact</span></a>
+      <span class="lang-switch">
+        <button class="lang-button" type="button" data-lang="fr" onclick="setLang('fr')">FR</button>
+        <span>/</span>
+        <button class="lang-button" type="button" data-lang="en" onclick="setLang('en')">EN</button>
+      </span>
     </nav>
   </div>
 </header>
 
-<section class="hero">
-  <div class="container">
-    <h1>
-      AIGLE CONSULT
-      <span data-fr="Mobilité académique & services de conseil académique"
-            data-en="Academic Mobility & Academic Consulting Services"></span>
-    </h1>
-
-    <p data-fr="Basée à Kinshasa, RDC, nous accompagnons les étudiants dans l’accès à l’enseignement supérieur en Europe."
-       data-en="Based in Kinshasa, DRC, we support students in pursuing higher education opportunities in Europe."></p>
-
-    <div class="buttons">
-      <a href="#services" class="btn-gold" data-fr="Nos services" data-en="Our Services">Nos services</a>
-      <a href="#contact" class="btn-outline" data-fr="Contactez-nous" data-en="Contact Us">Contactez-nous</a>
-    </div>
-  </div>
-</section>
-
-<section id="services" class="services">
-  <div class="container">
-    <h2 data-fr="Nos services" data-en="Our Services"></h2>
-    <div class="line"></div>
-
-    <div class="service-grid">
-      <div class="service">
-        <h3 data-fr="Orientation académique" data-en="Academic Guidance"></h3>
-        <p data-fr="Conseils personnalisés pour aider les étudiants à choisir les universités et programmes adaptés à leur profil académique et à leurs objectifs professionnels."
-           data-en="Personalized guidance to help students choose universities and study programs that match their academic background and career goals."></p>
-      </div>
-
-      <div class="service gold">
-        <h3 data-fr="Assistance aux candidatures" data-en="Application Assistance"></h3>
-        <p data-fr="Accompagnement complet durant tout le processus de candidature, y compris les dossiers universitaires et les procédures administratives."
-           data-en="Full support throughout the application process, including university applications, registration files, and administrative procedures."></p>
-      </div>
-
-      <div class="service">
-        <h3 data-fr="Pays & destinations d’études" data-en="Countries & Study Destinations"></h3>
-        <p data-fr="Nous orientons les étudiants vers des universités en France, en Belgique, en Grèce, en Roumanie et à Chypre du Nord qui accueillent des candidats internationaux."
-           data-en="We guide students to universities in France, Belgium, Greece, Romania, and Northern Cyprus that welcome international applicants."></p>
+<main>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow" data-fr="Mobilité académique & coopération internationale" data-en="Academic Mobility & International Cooperation">Academic Mobility & International Cooperation</p>
+      <h1>AIGLE CONSULT
+        <span data-fr="Relier les institutions. Créer des opportunités académiques internationales."
+              data-en="Connecting Institutions. Creating Global Academic Opportunities.">
+          Connecting Institutions. Creating Global Academic Opportunities.
+        </span>
+      </h1>
+      <p data-fr="Basée à Kinshasa, en République démocratique du Congo, Aigle Consult accompagne les étudiants et développe des liens de coopération avec les établissements d’enseignement supérieur."
+         data-en="Based in Kinshasa, Democratic Republic of the Congo, Aigle Consult supports students and develops cooperation with higher education institutions.">
+         Based in Kinshasa, Democratic Republic of the Congo, Aigle Consult supports students and develops cooperation with higher education institutions.
+      </p>
+      <div class="button-row">
+        <a class="button button-gold" href="students.html" data-fr="Je suis étudiant" data-en="I'm a Student">I'm a Student</a>
+        <a class="button button-outline" href="schools.html" data-fr="Je représente un établissement" data-en="I'm an Institution">I'm an Institution</a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="about" class="about">
-  <div class="narrow">
-    <h2 data-fr="À propos d’Aigle Consult" data-en="Through our academic partnerships"></h2>
-    <p data-fr="Aigle Consult est une agence de conseil basée à Kinshasa, RDC. Nous accompagnons les étudiants souhaitant poursuivre leurs études en Europe avec un encadrement professionnel, transparent et efficace."
-       data-en="Aigle Consult is a consulting agency based in Kinshasa, DRC. We support students wishing to pursue their studies in Europe with professional, transparent, and efficient guidance."></p>
-    <p data-fr="Nous assistons les étudiants dans leurs démarches de candidature auprès d’universités européennes et d’institutions d’enseignement supérieur ouvertes aux candidatures internationales. Nous facilitons l’accès à des programmes reconnus et aidons les étudiants à concrétiser leurs projets académiques internationaux."
-       data-en="We assist students in applying to European universities and higher education institutions that are open to international applications. We facilitate access to recognized programs and help students realize their international academic projects."></p>
-    <p data-fr="Notre travail repose sur le professionnalisme, la transparence et un engagement fort envers la réussite des étudiants, dans le respect des standards académiques internationaux."
-       data-en="Our work is based on professionalism, transparency, and a strong commitment to student success, while respecting international academic standards."></p>
-  </div>
-</section>
+  <section class="section section-white" id="about">
+    <div class="container prose">
+      <h2 data-fr="À propos d’Aigle Consult" data-en="About Aigle Consult">About Aigle Consult</h2>
+      <p data-fr="Aigle Consult est une agence de conseil basée à Kinshasa, en République démocratique du Congo. Nous accompagnons les étudiants dans leurs projets d’études internationales et souhaitons développer des relations de coopération avec des universités et établissements d’enseignement supérieur."
+         data-en="Aigle Consult is a consulting agency based in Kinshasa, Democratic Republic of the Congo. We support students pursuing international study opportunities and seek to develop cooperation with universities and higher education institutions.">
+         Aigle Consult is a consulting agency based in Kinshasa, Democratic Republic of the Congo. We support students pursuing international study opportunities and seek to develop cooperation with universities and higher education institutions.
+      </p>
+      <p data-fr="Notre approche repose sur l’écoute, la transparence, l’orientation adaptée aux profils et une communication claire avec les étudiants et les partenaires institutionnels."
+         data-en="Our approach is built on listening, transparency, guidance suited to each profile, and clear communication with students and institutional partners.">
+         Our approach is built on listening, transparency, guidance suited to each profile, and clear communication with students and institutional partners.
+      </p>
+    </div>
+  </section>
 
-<section id="approach" class="about">
-  <div class="narrow">
-    <h2 data-fr="Notre approche" data-en="Our Approach"></h2>
-    <p data-fr="Chez Aigle Consult, nous adoptons une approche structurée et éthique de la mobilité académique. Chaque profil étudiant est soigneusement analysé avant toute candidature."
-       data-en="At Aigle Consult, we follow a structured and ethical approach to academic mobility. Each student profile is carefully reviewed before any application is submitted."></p>
-    <p data-fr="Nous mettons l’accent sur une orientation précise, une documentation conforme et une communication claire afin de maximiser les chances de réussite académique de chaque étudiant."
-       data-en="We focus on proper guidance, accurate documentation, and clear communication throughout the application process to help maximize each student’s chances of academic success."></p>
-  </div>
-</section>
+  <section class="section section-soft" id="services">
+    <div class="container">
+      <div class="section-heading">
+        <h2 data-fr="Nos domaines d’activité" data-en="What We Do">What We Do</h2>
+        <p data-fr="Un accompagnement adapté aux étudiants et une ouverture à la coopération entre établissements."
+           data-en="Guidance for students and a commitment to cooperation between educational institutions.">
+           Guidance for students and a commitment to cooperation between educational institutions.
+        </p><div class="gold-rule"></div>
+      </div>
+      <div class="card-grid">
+        <article class="card"><h3 data-fr="Orientation académique" data-en="Academic Guidance">Academic Guidance</h3>
+          <p data-fr="Aider les étudiants à explorer des programmes et établissements correspondant à leur parcours et à leurs objectifs."
+             data-en="Helping students explore programmes and institutions that match their background and goals.">
+             Helping students explore programmes and institutions that match their background and goals.
+          </p></article>
+        <article class="card gold-top"><h3 data-fr="Accompagnement des candidatures" data-en="Application Guidance">Application Guidance</h3>
+          <p data-fr="Orienter les étudiants dans la préparation de leurs dossiers et la compréhension des étapes de candidature."
+             data-en="Guiding students as they prepare application documents and understand the application process.">
+             Guiding students as they prepare application documents and understand the application process.
+          </p></article>
+        <article class="card"><h3 data-fr="Coopération institutionnelle" data-en="Institutional Cooperation">Institutional Cooperation</h3>
+          <p data-fr="Échanger avec les universités intéressées par la mobilité étudiante et le développement de relations internationales."
+             data-en="Engaging with universities interested in student mobility and the development of international relationships.">
+             Engaging with universities interested in student mobility and the development of international relationships.
+          </p></article>
+      </div>
+    </div>
+  </section>
 
-<section id="contact" class="contact">
-  <div class="narrow">
-    <h2 data-fr="Contact & inscription" data-en="Contact & Registration"></h2>
-    <p data-fr="Si vous souhaitez poursuivre vos études en Europe, veuillez remplir le formulaire ci-dessous et un membre de notre équipe vous contactera."
-       data-en="If you are interested in pursuing your studies in Europe, please complete the form below and a member of our team will contact you."></p>
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-heading">
+        <h2 data-fr="Comment pouvons-nous vous accompagner ?" data-en="How Can We Help You?">How Can We Help You?</h2>
+        <p data-fr="Choisissez la page qui correspond à votre projet."
+           data-en="Choose the page that best matches your needs.">Choose the page that best matches your needs.</p>
+      </div>
+      <div class="audience-grid">
+        <article class="audience-card">
+          <div class="audience-mark">01</div>
+          <h3 data-fr="Pour les étudiants" data-en="For Students">For Students</h3>
+          <p data-fr="Découvrez notre accompagnement pour explorer les possibilités d’études à l’international et préparer votre candidature."
+             data-en="Learn about our guidance for exploring international study options and preparing your application.">
+             Learn about our guidance for exploring international study options and preparing your application.
+          </p>
+          <a class="button button-gold" href="students.html" data-fr="Découvrir la page étudiants" data-en="Explore Student Services">Explore Student Services</a>
+        </article>
+        <article class="audience-card">
+          <div class="audience-mark">02</div>
+          <h3 data-fr="Pour les universités" data-en="For Universities">For Universities</h3>
+          <p data-fr="Échangeons sur les possibilités de partenariat, de mobilité entrante et sortante et de coopération académique."
+             data-en="Let's discuss partnership opportunities, incoming and outgoing mobility, and academic cooperation.">
+             Let's discuss partnership opportunities, incoming and outgoing mobility, and academic cooperation.
+          </p>
+          <a class="button button-gold" href="schools.html" data-fr="Découvrir les partenariats" data-en="Explore Partnerships">Explore Partnerships</a>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    <form action="https://formspree.io/f/mlggrgew" method="POST">
-      <p><input type="text" name="name" placeholder="Nom complet / Full name" required></p>
-      <p><input type="email" name="email" placeholder="Email" required></p>
-      <p><input type="text" name="country" placeholder="Pays d'étude souhaité"></p>
-      <p><textarea name="message" placeholder="Votre message" rows="4" required></textarea></p>
-      <button type="submit" data-fr="Envoyer la demande" data-en="Submit Request">Envoyer la demande</button>
-    </form>
+  <section class="section section-soft" id="contact">
+    <div class="container contact-layout">
+      <div class="contact-copy">
+        <h2 data-fr="Entrons en contact" data-en="Get in Touch">Get in Touch</h2>
+        <p data-fr="Vous êtes étudiant ou représentant d’un établissement ? Contactez-nous pour discuter de votre projet."
+           data-en="Are you a student or an institutional representative? Contact us to discuss your plans.">
+           Are you a student or an institutional representative? Contact us to discuss your plans.
+        </p>
+        <div class="contact-details">
+          <p><strong data-fr="Localisation :" data-en="Location:">Location:</strong> Kinshasa, RDC</p>
+          <p><strong>Email:</strong> <a href="mailto:contact@aigleconsult.net">contact@aigleconsult.net</a></p>
+          <p><strong data-fr="Téléphone :" data-en="Phone:">Phone:</strong> <a href="tel:+243827704694">+243 827 704 694</a></p>
+        </div>
+      </div>
+      <form class="contact-form" action="https://formspree.io/f/mlggrgew" method="POST">
+        <input type="hidden" name="enquiry_type" value="General website enquiry">
+        <div class="form-grid">
+          <div class="form-field"><label for="home-name" data-fr="Nom complet" data-en="Full name">Full name</label><input id="home-name" name="name" required></div>
+          <div class="form-field"><label for="home-email">Email</label><input id="home-email" type="email" name="email" required></div>
+          <div class="form-field full"><label for="home-message" data-fr="Votre message" data-en="Your message">Your message</label><textarea id="home-message" name="message" required></textarea></div>
+        </div>
+        <button class="button button-gold" type="submit" data-fr="Envoyer le message" data-en="Send Message">Send Message</button>
+      </form>
+    </div>
+  </section>
+</main>
 
-    <p style="margin-top:30px;">
-      <strong data-fr="Localisation :" data-en="Location:">Localisation :</strong> Kinshasa, RDC<br>
-      <strong>E-mail:</strong> <a href="mailto:contact@aigleconsult.net">contact@aigleconsult.net</a><br>
-      <strong data-fr="Téléphone :" data-en="Phone:">Téléphone :</strong> <a href="tel:+243827704694">+243 827 704 694</a>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="students.html">For Students</a>
+      <a href="schools.html">For Schools</a>
+      <a href="mailto:contact@aigleconsult.net">Email us</a>
+    </div>
+    <p data-fr="© 2026 Aigle Consult – Agence de conseil académique. Tous droits réservés."
+       data-en="© 2026 Aigle Consult – Academic Consulting. All rights reserved.">
+       © 2026 Aigle Consult – Academic Consulting. All rights reserved.
     </p>
   </div>
-</section>
-
-<footer>
-  <span data-fr="© 2026 Aigle Consult – Agence de conseil académique. Enregistrée en République Démocratique du Congo. Tous droits réservés."
-        data-en="© 2026 Aigle Consult – Academic Consulting Agency. Registered in the Democratic Republic of the Congo. All rights reserved.">
-  </span>
 </footer>
-
 <div class="floating">
-  <a href="https://wa.me/243827704694" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-  <a href="https://www.facebook.com/aigleconsult/" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://wa.me/243827704694" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i>WA</a>
+  <a href="https://www.facebook.com/aigleconsult/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
 </div>
-
-<script>
-function setLang(lang) {
-  document.querySelectorAll('[data-fr]').forEach(el => {
-    el.textContent = el.dataset[lang];
-  });
-}
-setLang('fr');
-</script>
-
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </body>
 </html>
-
-
-
-
